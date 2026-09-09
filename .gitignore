@@ -5,3 +5,5 @@ dist/
 .vite/
 data/auto/deezer-artist-cache.json
 .vercel/
+.vercel
+.env*

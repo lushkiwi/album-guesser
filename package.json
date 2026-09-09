@@ -12,6 +12,7 @@
     "data:merge": "node scripts/merge-albums.mjs",
     "data:art": "node scripts/resolve-art.mjs",
     "data:expand": "node scripts/expand-deezer.mjs",
+    "data:years": "node scripts/fix-years.mjs",
     "data": "npm run data:merge && npm run data:art"
   },
   "dependencies": {

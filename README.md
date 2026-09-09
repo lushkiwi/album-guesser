@@ -50,9 +50,15 @@ npm run data:art -- --only <id>,<id> --force   # redo specific albums
 `data/auto/deezer-albums.json`, which the merge step reads after the curated files:
 
 ```bash
-npm run data:expand     # ~10 min: curated artists + genre charts + related artists -> discographies
+npm run data:expand     # ~5 min: curated artists + related artists -> discographies -> scored albums
+npm run data:years      # ~35 min: fix reissue years (one iTunes request per artist; --mb adds MusicBrainz)
 npm run data            # merge (curated always wins on collision) -> covers -> src/data/albums.json
 ```
+
+Deezer's release dates are often the date of a digital reissue (it lists Fleetwood Mac's *Tusk*
+as 2015), so `scripts/fix-years.mjs` replaces them with the earliest release date found in the
+artist's iTunes discography, or MusicBrainz's first-release date when available. Both are cached in
+`data/auto/`.
 
 How an auto album gets its score: Deezer reports a fan count per album. The script looks up the
 fan counts of the curated albums it encounters, matches quantiles between those and the curated

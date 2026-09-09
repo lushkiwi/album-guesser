@@ -1,0 +1,241 @@
+[
+  {
+    "id": "daft-punk--discovery",
+    "title": "Discovery",
+    "artist": "Daft Punk",
+    "year": 2001,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "kendrick-lamar--to-pimp-a-butterfly",
+    "title": "To Pimp a Butterfly",
+    "artist": "Kendrick Lamar",
+    "year": 2015,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "tame-impala--currents",
+    "title": "Currents",
+    "artist": "Tame Impala",
+    "year": 2015,
+    "genres": [
+      "Indie",
+      "Alternative"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "frank-ocean--blonde",
+    "title": "Blonde",
+    "artist": "Frank Ocean",
+    "year": 2016,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Blond"
+    ]
+  },
+  {
+    "id": "taylor-swift--1989",
+    "title": "1989",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "arctic-monkeys--am",
+    "title": "AM",
+    "artist": "Arctic Monkeys",
+    "year": 2013,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "nirvana--nevermind",
+    "title": "Nevermind",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "pink-floyd--the-dark-side-of-the-moon",
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "year": 1973,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Dark Side of the Moon"
+    ]
+  },
+  {
+    "id": "adele--21",
+    "title": "21",
+    "artist": "Adele",
+    "year": 2011,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "tyler-the-creator--igor",
+    "title": "IGOR",
+    "artist": "Tyler, The Creator",
+    "year": 2019,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "lorde--melodrama",
+    "title": "Melodrama",
+    "artist": "Lorde",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "the-strokes--is-this-it",
+    "title": "Is This It",
+    "artist": "The Strokes",
+    "year": 2001,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "bad-bunny--un-verano-sin-ti",
+    "title": "Un Verano Sin Ti",
+    "artist": "Bad Bunny",
+    "year": 2022,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "fleetwood-mac--rumours",
+    "title": "Rumours",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genres": [
+      "Rock",
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "billie-eilish--when-we-all-fall-asleep-where-do-we-go",
+    "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "weezer--weezer",
+    "title": "Weezer",
+    "artist": "Weezer",
+    "year": 1994,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "The Blue Album",
+      "Blue Album"
+    ]
+  },
+  {
+    "id": "miles-davis--kind-of-blue",
+    "title": "Kind of Blue",
+    "artist": "Miles Davis",
+    "year": 1959,
+    "genres": [
+      "Jazz"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "metallica--master-of-puppets",
+    "title": "Master of Puppets",
+    "artist": "Metallica",
+    "year": 1986,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "bob-marley-the-wailers--legend",
+    "title": "Legend",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1984,
+    "genres": [
+      "Reggae"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "bts--map-of-the-soul-7",
+    "title": "Map of the Soul: 7",
+    "artist": "BTS",
+    "year": 2020,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  }
+]

@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "beastie-boys--paul-s-boutique",
+    "title": "Paul's Boutique",
+    "artist": "Beastie Boys",
+    "year": 1989,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "n-w-a--straight-outta-compton",
+    "title": "Straight Outta Compton",
+    "artist": "N.W.A",
+    "year": 1988,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "public-enemy--it-takes-a-nation-of-millions-to-hold-us-back",
+    "title": "It Takes a Nation of Millions to Hold Us Back",
+    "artist": "Public Enemy",
+    "year": 1988,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "a-tribe-called-quest--the-low-end-theory",
+    "title": "The Low End Theory",
+    "artist": "A Tribe Called Quest",
+    "year": 1991,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "dr-dre--the-chronic",
+    "title": "The Chronic",
+    "artist": "Dr. Dre",
+    "year": 1992,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "wu-tang-clan--enter-the-wu-tang-36-chambers",
+    "title": "Enter the Wu-Tang (36 Chambers)",
+    "artist": "Wu-Tang Clan",
+    "year": 1993,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "36 Chambers",
+      "Enter the Wu-Tang"
+    ]
+  },
+  {
+    "id": "snoop-dogg--doggystyle",
+    "title": "Doggystyle",
+    "artist": "Snoop Dogg",
+    "year": 1993,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "nas--illmatic",
+    "title": "Illmatic",
+    "artist": "Nas",
+    "year": 1994,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "the-notorious-b-i-g--ready-to-die",
+    "title": "Ready to Die",
+    "artist": "The Notorious B.I.G.",
+    "year": 1994,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Biggie Ready to Die"
+    ]
+  },
+  {
+    "id": "2pac--all-eyez-on-me",
+    "title": "All Eyez on Me",
+    "artist": "2Pac",
+    "year": 1996,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "jay-z--reasonable-doubt",
+    "title": "Reasonable Doubt",
+    "artist": "Jay-Z",
+    "year": 1996,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "fugees--the-score",
+    "title": "The Score",
+    "artist": "Fugees",
+    "year": 1996,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "missy-elliott--supa-dupa-fly",
+    "title": "Supa Dupa Fly",
+    "artist": "Missy Elliott",
+    "year": 1997,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "the-notorious-b-i-g--life-after-death",
+    "title": "Life After Death",
+    "artist": "The Notorious B.I.G.",
+    "year": 1997,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "outkast--aquemini",
+    "title": "Aquemini",
+    "artist": "OutKast",
+    "year": 1998,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lauryn-hill--the-miseducation-of-lauryn-hill",
+    "title": "The Miseducation of Lauryn Hill",
+    "artist": "Lauryn Hill",
+    "year": 1998,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Miseducation",
+      "Ms. Lauryn Hill"
+    ]
+  },
+  {
+    "id": "eminem--the-slim-shady-lp",
+    "title": "The Slim Shady LP",
+    "artist": "Eminem",
+    "year": 1999,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "dr-dre--2001",
+    "title": "2001",
+    "artist": "Dr. Dre",
+    "year": 1999,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Chronic 2001"
+    ]
+  },
+  {
+    "id": "outkast--stankonia",
+    "title": "Stankonia",
+    "artist": "OutKast",
+    "year": 2000,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "eminem--the-marshall-mathers-lp",
+    "title": "The Marshall Mathers LP",
+    "artist": "Eminem",
+    "year": 2000,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "MMLP"
+    ]
+  },
+  {
+    "id": "jay-z--the-blueprint",
+    "title": "The Blueprint",
+    "artist": "Jay-Z",
+    "year": 2001,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "eminem--the-eminem-show",
+    "title": "The Eminem Show",
+    "artist": "Eminem",
+    "year": 2002,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "50-cent--get-rich-or-die-tryin",
+    "title": "Get Rich or Die Tryin'",
+    "artist": "50 Cent",
+    "year": 2003,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "outkast--speakerboxxx-the-love-below",
+    "title": "Speakerboxxx/The Love Below",
+    "artist": "OutKast",
+    "year": 2003,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "The Love Below",
+      "Speakerboxxx"
+    ]
+  },
+  {
+    "id": "jay-z--the-black-album",
+    "title": "The Black Album",
+    "artist": "Jay-Z",
+    "year": 2003,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "kanye-west--the-college-dropout",
+    "title": "The College Dropout",
+    "artist": "Kanye West",
+    "year": 2004,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "madvillain--madvillainy",
+    "title": "Madvillainy",
+    "artist": "Madvillain",
+    "year": 2004,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "MF DOOM Madvillainy"
+    ]
+  },
+  {
+    "id": "mf-doom--mm-food",
+    "title": "MM..FOOD",
+    "artist": "MF DOOM",
+    "year": 2004,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "MM FOOD",
+      "MMFOOD"
+    ]
+  },
+  {
+    "id": "kanye-west--late-registration",
+    "title": "Late Registration",
+    "artist": "Kanye West",
+    "year": 2005,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "lil-wayne--tha-carter-ii",
+    "title": "Tha Carter II",
+    "artist": "Lil Wayne",
+    "year": 2005,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "The Carter II"
+    ]
+  },
+  {
+    "id": "lupe-fiasco--lupe-fiasco-s-food-liquor",
+    "title": "Lupe Fiasco's Food & Liquor",
+    "artist": "Lupe Fiasco",
+    "year": 2006,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Food & Liquor",
+      "Food and Liquor"
+    ]
+  },
+  {
+    "id": "kanye-west--graduation",
+    "title": "Graduation",
+    "artist": "Kanye West",
+    "year": 2007,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "m-i-a--kala",
+    "title": "Kala",
+    "artist": "M.I.A.",
+    "year": 2007,
+    "genres": [
+      "Hip-Hop",
+      "Electronic"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "lil-wayne--tha-carter-iii",
+    "title": "Tha Carter III",
+    "artist": "Lil Wayne",
+    "year": 2008,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "The Carter III"
+    ]
+  },
+  {
+    "id": "kanye-west--808s-heartbreak",
+    "title": "808s & Heartbreak",
+    "artist": "Kanye West",
+    "year": 2008,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "808s and Heartbreak",
+      "808s"
+    ]
+  },
+  {
+    "id": "kid-cudi--man-on-the-moon-the-end-of-day",
+    "title": "Man on the Moon: The End of Day",
+    "artist": "Kid Cudi",
+    "year": 2009,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Man on the Moon"
+    ]
+  },
+  {
+    "id": "kid-cudi--man-on-the-moon-ii-the-legend-of-mr-rager",
+    "title": "Man on the Moon II: The Legend of Mr. Rager",
+    "artist": "Kid Cudi",
+    "year": 2010,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Man on the Moon II"
+    ]
+  },
+  {
+    "id": "drake--thank-me-later",
+    "title": "Thank Me Later",
+    "artist": "Drake",
+    "year": 2010,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "kanye-west--my-beautiful-dark-twisted-fantasy",
+    "title": "My Beautiful Dark Twisted Fantasy",
+    "artist": "Kanye West",
+    "year": 2010,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "MBDTF"
+    ]
+  },
+  {
+    "id": "nicki-minaj--pink-friday",
+    "title": "Pink Friday",
+    "artist": "Nicki Minaj",
+    "year": 2010,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "drake--take-care",
+    "title": "Take Care",
+    "artist": "Drake",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "jay-z-kanye-west--watch-the-throne",
+    "title": "Watch the Throne",
+    "artist": "Jay-Z & Kanye West",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "WTT"
+    ]
+  },
+  {
+    "id": "kendrick-lamar--section-80",
+    "title": "Section.80",
+    "artist": "Kendrick Lamar",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Section 80"
+    ]
+  },
+  {
+    "id": "tyler-the-creator--goblin",
+    "title": "Goblin",
+    "artist": "Tyler, The Creator",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "mac-miller--blue-slide-park",
+    "title": "Blue Slide Park",
+    "artist": "Mac Miller",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "childish-gambino--camp",
+    "title": "Camp",
+    "artist": "Childish Gambino",
+    "year": 2011,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "kendrick-lamar--good-kid-m-a-a-d-city",
+    "title": "good kid, m.A.A.d city",
+    "artist": "Kendrick Lamar",
+    "year": 2012,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "GKMC",
+      "Good Kid Maad City"
+    ]
+  },
+  {
+    "id": "drake--nothing-was-the-same",
+    "title": "Nothing Was the Same",
+    "artist": "Drake",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "NWTS"
+    ]
+  },
+  {
+    "id": "kanye-west--yeezus",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "childish-gambino--because-the-internet",
+    "title": "Because the Internet",
+    "artist": "Childish Gambino",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "chance-the-rapper--acid-rap",
+    "title": "Acid Rap",
+    "artist": "Chance the Rapper",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "a-ap-rocky--long-live-a-ap",
+    "title": "LONG.LIVE.A$AP",
+    "artist": "A$AP Rocky",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Long Live ASAP"
+    ]
+  },
+  {
+    "id": "earl-sweatshirt--doris",
+    "title": "Doris",
+    "artist": "Earl Sweatshirt",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "eminem--the-marshall-mathers-lp-2",
+    "title": "The Marshall Mathers LP 2",
+    "artist": "Eminem",
+    "year": 2013,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "MMLP2"
+    ]
+  },
+  {
+    "id": "j-cole--2014-forest-hills-drive",
+    "title": "2014 Forest Hills Drive",
+    "artist": "J. Cole",
+    "year": 2014,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Forest Hills Drive"
+    ]
+  },
+  {
+    "id": "nicki-minaj--the-pinkprint",
+    "title": "The Pinkprint",
+    "artist": "Nicki Minaj",
+    "year": 2014,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "mac-miller--faces",
+    "title": "Faces",
+    "artist": "Mac Miller",
+    "year": 2014,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "drake--if-you-re-reading-this-it-s-too-late",
+    "title": "If You're Reading This It's Too Late",
+    "artist": "Drake",
+    "year": 2015,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "IYRTITL"
+    ]
+  },
+  {
+    "id": "travis-scott--rodeo",
+    "title": "Rodeo",
+    "artist": "Travis Scott",
+    "year": 2015,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "a-ap-rocky--at-long-last-a-ap",
+    "title": "AT.LONG.LAST.A$AP",
+    "artist": "A$AP Rocky",
+    "year": 2015,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "At Long Last ASAP",
+      "ALLA"
+    ]
+  },
+  {
+    "id": "future--ds2",
+    "title": "DS2",
+    "artist": "Future",
+    "year": 2015,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Dirty Sprite 2"
+    ]
+  },
+  {
+    "id": "kanye-west--the-life-of-pablo",
+    "title": "The Life of Pablo",
+    "artist": "Kanye West",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "TLOP"
+    ]
+  },
+  {
+    "id": "drake--views",
+    "title": "Views",
+    "artist": "Drake",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "chance-the-rapper--coloring-book",
+    "title": "Coloring Book",
+    "artist": "Chance the Rapper",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "travis-scott--birds-in-the-trap-sing-mcknight",
+    "title": "Birds in the Trap Sing McKnight",
+    "artist": "Travis Scott",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Birds in the Trap"
+    ]
+  },
+  {
+    "id": "j-cole--4-your-eyez-only",
+    "title": "4 Your Eyez Only",
+    "artist": "J. Cole",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "danny-brown--atrocity-exhibition",
+    "title": "Atrocity Exhibition",
+    "artist": "Danny Brown",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "21-savage-metro-boomin--savage-mode",
+    "title": "Savage Mode",
+    "artist": "21 Savage & Metro Boomin",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "post-malone--stoney",
+    "title": "Stoney",
+    "artist": "Post Malone",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "mac-miller--the-divine-feminine",
+    "title": "The Divine Feminine",
+    "artist": "Mac Miller",
+    "year": 2016,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "kendrick-lamar--damn",
+    "title": "DAMN.",
+    "artist": "Kendrick Lamar",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Damn"
+    ]
+  },
+  {
+    "id": "drake--more-life",
+    "title": "More Life",
+    "artist": "Drake",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "tyler-the-creator--flower-boy",
+    "title": "Flower Boy",
+    "artist": "Tyler, The Creator",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Scum Fuck Flower Boy"
+    ]
+  },
+  {
+    "id": "playboi-carti--playboi-carti",
+    "title": "Playboi Carti",
+    "artist": "Playboi Carti",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lil-uzi-vert--luv-is-rage-2",
+    "title": "Luv Is Rage 2",
+    "artist": "Lil Uzi Vert",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "migos--culture",
+    "title": "Culture",
+    "artist": "Migos",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "logic--everybody",
+    "title": "Everybody",
+    "artist": "Logic",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "xxxtentacion--17",
+    "title": "17",
+    "artist": "XXXTENTACION",
+    "year": 2017,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "drake--scorpion",
+    "title": "Scorpion",
+    "artist": "Drake",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "kanye-west--ye",
+    "title": "ye",
+    "artist": "Kanye West",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Ye"
+    ]
+  },
+  {
+    "id": "kids-see-ghosts--kids-see-ghosts",
+    "title": "Kids See Ghosts",
+    "artist": "Kids See Ghosts",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "KSG"
+    ]
+  },
+  {
+    "id": "travis-scott--astroworld",
+    "title": "Astroworld",
+    "artist": "Travis Scott",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "cardi-b--invasion-of-privacy",
+    "title": "Invasion of Privacy",
+    "artist": "Cardi B",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "mac-miller--swimming",
+    "title": "Swimming",
+    "artist": "Mac Miller",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "playboi-carti--die-lit",
+    "title": "Die Lit",
+    "artist": "Playboi Carti",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "pusha-t--daytona",
+    "title": "DAYTONA",
+    "artist": "Pusha T",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Daytona"
+    ]
+  },
+  {
+    "id": "denzel-curry--ta13oo",
+    "title": "TA13OO",
+    "artist": "Denzel Curry",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Taboo"
+    ]
+  },
+  {
+    "id": "earl-sweatshirt--some-rap-songs",
+    "title": "Some Rap Songs",
+    "artist": "Earl Sweatshirt",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "noname--room-25",
+    "title": "Room 25",
+    "artist": "Noname",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "j-cole--kod",
+    "title": "KOD",
+    "artist": "J. Cole",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  }
+]

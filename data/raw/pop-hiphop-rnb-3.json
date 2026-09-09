@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "michael-jackson--off-the-wall",
+    "title": "Off the Wall",
+    "artist": "Michael Jackson",
+    "year": 1979,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "michael-jackson--thriller",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "madonna--like-a-virgin",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "year": 1984,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "prince--purple-rain",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "year": 1984,
+    "genres": [
+      "Pop",
+      "Soul",
+      "Rock"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "whitney-houston--whitney-houston",
+    "title": "Whitney Houston",
+    "artist": "Whitney Houston",
+    "year": 1985,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "michael-jackson--bad",
+    "title": "Bad",
+    "artist": "Michael Jackson",
+    "year": 1987,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "mariah-carey--merry-christmas",
+    "title": "Merry Christmas",
+    "artist": "Mariah Carey",
+    "year": 1994,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "mariah-carey--daydream",
+    "title": "Daydream",
+    "artist": "Mariah Carey",
+    "year": 1995,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "spice-girls--spice",
+    "title": "Spice",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "britney-spears--baby-one-more-time",
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "year": 1999,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Baby One More Time"
+    ]
+  },
+  {
+    "id": "backstreet-boys--millennium",
+    "title": "Millennium",
+    "artist": "Backstreet Boys",
+    "year": 1999,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "nsync--no-strings-attached",
+    "title": "No Strings Attached",
+    "artist": "*NSYNC",
+    "year": 2000,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "NSYNC No Strings Attached"
+    ]
+  },
+  {
+    "id": "britney-spears--oops-i-did-it-again",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "year": 2000,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Oops I Did It Again"
+    ]
+  },
+  {
+    "id": "christina-aguilera--stripped",
+    "title": "Stripped",
+    "artist": "Christina Aguilera",
+    "year": 2002,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "maroon-5--songs-about-jane",
+    "title": "Songs About Jane",
+    "artist": "Maroon 5",
+    "year": 2002,
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "mariah-carey--the-emancipation-of-mimi",
+    "title": "The Emancipation of Mimi",
+    "artist": "Mariah Carey",
+    "year": 2005,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "justin-timberlake--futuresex-lovesounds",
+    "title": "FutureSex/LoveSounds",
+    "artist": "Justin Timberlake",
+    "year": 2006,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "FutureSex LoveSounds"
+    ]
+  },
+  {
+    "id": "rihanna--good-girl-gone-bad",
+    "title": "Good Girl Gone Bad",
+    "artist": "Rihanna",
+    "year": 2007,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "britney-spears--blackout",
+    "title": "Blackout",
+    "artist": "Britney Spears",
+    "year": 2007,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--fearless",
+    "title": "Fearless",
+    "artist": "Taylor Swift",
+    "year": 2008,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--the-fame",
+    "title": "The Fame",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "adele--19",
+    "title": "19",
+    "artist": "Adele",
+    "year": 2008,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--the-fame-monster",
+    "title": "The Fame Monster",
+    "artist": "Lady Gaga",
+    "year": 2009,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "katy-perry--teenage-dream",
+    "title": "Teenage Dream",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "bruno-mars--doo-wops-hooligans",
+    "title": "Doo-Wops & Hooligans",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Doo Wops and Hooligans"
+    ]
+  },
+  {
+    "id": "kesha--animal",
+    "title": "Animal",
+    "artist": "Kesha",
+    "year": 2010,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "justin-bieber--my-world-2-0",
+    "title": "My World 2.0",
+    "artist": "Justin Bieber",
+    "year": 2010,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--speak-now",
+    "title": "Speak Now",
+    "artist": "Taylor Swift",
+    "year": 2010,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "rihanna--loud",
+    "title": "Loud",
+    "artist": "Rihanna",
+    "year": 2010,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "one-direction--up-all-night",
+    "title": "Up All Night",
+    "artist": "One Direction",
+    "year": 2011,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--born-this-way",
+    "title": "Born This Way",
+    "artist": "Lady Gaga",
+    "year": 2011,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "lana-del-rey--born-to-die",
+    "title": "Born to Die",
+    "artist": "Lana Del Rey",
+    "year": 2012,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--red",
+    "title": "Red",
+    "artist": "Taylor Swift",
+    "year": 2012,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "one-direction--take-me-home",
+    "title": "Take Me Home",
+    "artist": "One Direction",
+    "year": 2012,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "bruno-mars--unorthodox-jukebox",
+    "title": "Unorthodox Jukebox",
+    "artist": "Bruno Mars",
+    "year": 2012,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "rihanna--unapologetic",
+    "title": "Unapologetic",
+    "artist": "Rihanna",
+    "year": 2012,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "marina-and-the-diamonds--electra-heart",
+    "title": "Electra Heart",
+    "artist": "Marina and the Diamonds",
+    "year": 2012,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "miley-cyrus--bangerz",
+    "title": "Bangerz",
+    "artist": "Miley Cyrus",
+    "year": 2013,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "katy-perry--prism",
+    "title": "PRISM",
+    "artist": "Katy Perry",
+    "year": 2013,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Prism"
+    ]
+  },
+  {
+    "id": "lorde--pure-heroine",
+    "title": "Pure Heroine",
+    "artist": "Lorde",
+    "year": 2013,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--artpop",
+    "title": "ARTPOP",
+    "artist": "Lady Gaga",
+    "year": 2013,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Artpop"
+    ]
+  },
+  {
+    "id": "one-direction--midnight-memories",
+    "title": "Midnight Memories",
+    "artist": "One Direction",
+    "year": 2013,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "ariana-grande--my-everything",
+    "title": "My Everything",
+    "artist": "Ariana Grande",
+    "year": 2014,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lana-del-rey--ultraviolence",
+    "title": "Ultraviolence",
+    "artist": "Lana Del Rey",
+    "year": 2014,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "sia--1000-forms-of-fear",
+    "title": "1000 Forms of Fear",
+    "artist": "Sia",
+    "year": 2014,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "sam-smith--in-the-lonely-hour",
+    "title": "In the Lonely Hour",
+    "artist": "Sam Smith",
+    "year": 2014,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "adele--25",
+    "title": "25",
+    "artist": "Adele",
+    "year": 2015,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "carly-rae-jepsen--emotion",
+    "title": "Emotion",
+    "artist": "Carly Rae Jepsen",
+    "year": 2015,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "E MO TION"
+    ]
+  },
+  {
+    "id": "justin-bieber--purpose",
+    "title": "Purpose",
+    "artist": "Justin Bieber",
+    "year": 2015,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "halsey--badlands",
+    "title": "BADLANDS",
+    "artist": "Halsey",
+    "year": 2015,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Badlands"
+    ]
+  },
+  {
+    "id": "melanie-martinez--cry-baby",
+    "title": "Cry Baby",
+    "artist": "Melanie Martinez",
+    "year": 2015,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-weeknd--beauty-behind-the-madness",
+    "title": "Beauty Behind the Madness",
+    "artist": "The Weeknd",
+    "year": 2015,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "rihanna--anti",
+    "title": "ANTI",
+    "artist": "Rihanna",
+    "year": 2016,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Anti"
+    ]
+  },
+  {
+    "id": "bruno-mars--24k-magic",
+    "title": "24K Magic",
+    "artist": "Bruno Mars",
+    "year": 2016,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "the-weeknd--starboy",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "year": 2016,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "harry-styles--harry-styles",
+    "title": "Harry Styles",
+    "artist": "Harry Styles",
+    "year": 2017,
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "ed-sheeran--divide",
+    "title": "÷",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Divide"
+    ]
+  },
+  {
+    "id": "dua-lipa--dua-lipa",
+    "title": "Dua Lipa",
+    "artist": "Dua Lipa",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lana-del-rey--lust-for-life",
+    "title": "Lust for Life",
+    "artist": "Lana Del Rey",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "kesha--rainbow",
+    "title": "Rainbow",
+    "artist": "Kesha",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "billie-eilish--dont-smile-at-me",
+    "title": "dont smile at me",
+    "artist": "Billie Eilish",
+    "year": 2017,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Don't Smile at Me"
+    ]
+  },
+  {
+    "id": "taylor-swift--reputation",
+    "title": "reputation",
+    "artist": "Taylor Swift",
+    "year": 2017,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Reputation"
+    ]
+  },
+  {
+    "id": "camila-cabello--camila",
+    "title": "Camila",
+    "artist": "Camila Cabello",
+    "year": 2018,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "ariana-grande--sweetener",
+    "title": "Sweetener",
+    "artist": "Ariana Grande",
+    "year": 2018,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "troye-sivan--bloom",
+    "title": "Bloom",
+    "artist": "Troye Sivan",
+    "year": 2018,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "shawn-mendes--shawn-mendes",
+    "title": "Shawn Mendes",
+    "artist": "Shawn Mendes",
+    "year": 2018,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "ariana-grande--thank-u-next",
+    "title": "thank u, next",
+    "artist": "Ariana Grande",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Thank U Next"
+    ]
+  },
+  {
+    "id": "lana-del-rey--norman-fucking-rockwell",
+    "title": "Norman Fucking Rockwell!",
+    "artist": "Lana Del Rey",
+    "year": 2019,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "NFR",
+      "Norman Fucking Rockwell"
+    ]
+  },
+  {
+    "id": "taylor-swift--lover",
+    "title": "Lover",
+    "artist": "Taylor Swift",
+    "year": 2019,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "post-malone--hollywood-s-bleeding",
+    "title": "Hollywood's Bleeding",
+    "artist": "Post Malone",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lizzo--cuz-i-love-you",
+    "title": "Cuz I Love You",
+    "artist": "Lizzo",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "doja-cat--hot-pink",
+    "title": "Hot Pink",
+    "artist": "Doja Cat",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "dua-lipa--future-nostalgia",
+    "title": "Future Nostalgia",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--folklore",
+    "title": "folklore",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "Folk",
+      "Indie"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Folklore"
+    ]
+  },
+  {
+    "id": "taylor-swift--evermore",
+    "title": "evermore",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "Folk",
+      "Indie"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Evermore"
+    ]
+  },
+  {
+    "id": "the-weeknd--after-hours",
+    "title": "After Hours",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--chromatica",
+    "title": "Chromatica",
+    "artist": "Lady Gaga",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "harry-styles--fine-line",
+    "title": "Fine Line",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "halsey--manic",
+    "title": "Manic",
+    "artist": "Halsey",
+    "year": 2020,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "miley-cyrus--plastic-hearts",
+    "title": "Plastic Hearts",
+    "artist": "Miley Cyrus",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "conan-gray--kid-krow",
+    "title": "Kid Krow",
+    "artist": "Conan Gray",
+    "year": 2020,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "ariana-grande--positions",
+    "title": "Positions",
+    "artist": "Ariana Grande",
+    "year": 2020,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "olivia-rodrigo--sour",
+    "title": "SOUR",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Sour"
+    ]
+  },
+  {
+    "id": "billie-eilish--happier-than-ever",
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "year": 2021,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "doja-cat--planet-her",
+    "title": "Planet Her",
+    "artist": "Doja Cat",
+    "year": 2021,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "adele--30",
+    "title": "30",
+    "artist": "Adele",
+    "year": 2021,
+    "genres": [
+      "Pop",
+      "Soul"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "lorde--solar-power",
+    "title": "Solar Power",
+    "artist": "Lorde",
+    "year": 2021,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--fearless-taylor-s-version",
+    "title": "Fearless (Taylor's Version)",
+    "artist": "Taylor Swift",
+    "year": 2021,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--red-taylor-s-version",
+    "title": "Red (Taylor's Version)",
+    "artist": "Taylor Swift",
+    "year": 2021,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--midnights",
+    "title": "Midnights",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "harry-styles--harry-s-house",
+    "title": "Harry's House",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "beyonce--renaissance",
+    "title": "RENAISSANCE",
+    "artist": "Beyoncé",
+    "year": 2022,
+    "genres": [
+      "Pop",
+      "Electronic",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Renaissance"
+    ]
+  },
+  {
+    "id": "the-weeknd--dawn-fm",
+    "title": "Dawn FM",
+    "artist": "The Weeknd",
+    "year": 2022,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "sabrina-carpenter--emails-i-can-t-send",
+    "title": "emails i can't send",
+    "artist": "Sabrina Carpenter",
+    "year": 2022,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Emails I Cant Send"
+    ]
+  },
+  {
+    "id": "charli-xcx--crash",
+    "title": "Crash",
+    "artist": "Charli xcx",
+    "year": 2022,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  }
+]

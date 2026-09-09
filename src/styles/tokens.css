@@ -1,0 +1,34 @@
+/* Spotify design tokens */
+:root {
+  --bg-base: #121212;
+  --bg-black: #000;
+  --bg-highlight: #1a1a1a;
+  --bg-press: #000;
+  --bg-elevated: #242424;
+  --bg-elevated-highlight: #2a2a2a;
+  --bg-card: #181818;
+  --bg-card-hover: #282828;
+  --text-base: #fff;
+  --text-subdued: #b3b3b3;
+  --essential-bright-accent: #1ed760;
+  --brand: #1db954;
+  --error: #f15e6c;
+  --toast-blue: #2e77d0;
+  --border: #292929;
+
+  --track: #4d4d4d;
+  --dropdown: #282828;
+  --dropdown-hover: #3e3e3e;
+
+  --radius: 8px;
+  --radius-pill: 500px;
+  --gap: 8px;
+  --sidebar-w: 300px;
+  --bottom-bar-h: 84px;
+
+  --font: 'Figtree', 'CircularSp', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  --ease: cubic-bezier(0.3, 0, 0, 1);
+
+  color-scheme: dark;
+}

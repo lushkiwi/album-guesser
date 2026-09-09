@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "the-beatles--sgt-pepper-s-lonely-hearts-club-band",
+    "title": "Sgt. Pepper's Lonely Hearts Club Band",
+    "artist": "The Beatles",
+    "year": 1967,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Sgt. Pepper",
+      "Sgt Peppers",
+      "Sgt Pepper's"
+    ]
+  },
+  {
+    "id": "led-zeppelin--led-zeppelin-iv",
+    "title": "Led Zeppelin IV",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Untitled",
+      "Zoso",
+      "Four Symbols",
+      "Led Zeppelin 4"
+    ]
+  },
+  {
+    "id": "pink-floyd--wish-you-were-here",
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "year": 1975,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "queen--greatest-hits",
+    "title": "Greatest Hits",
+    "artist": "Queen",
+    "year": 1981,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-who--tommy",
+    "title": "Tommy",
+    "artist": "The Who",
+    "year": 1969,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "the-jimi-hendrix-experience--are-you-experienced",
+    "title": "Are You Experienced",
+    "artist": "The Jimi Hendrix Experience",
+    "year": 1967,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "ac-dc--highway-to-hell",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "year": 1979,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "u2--the-joshua-tree",
+    "title": "The Joshua Tree",
+    "artist": "U2",
+    "year": 1987,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "def-leppard--hysteria",
+    "title": "Hysteria",
+    "artist": "Def Leppard",
+    "year": 1987,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "bob-dylan--blonde-on-blonde",
+    "title": "Blonde on Blonde",
+    "artist": "Bob Dylan",
+    "year": 1966,
+    "genres": [
+      "Rock",
+      "Folk"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "rush--moving-pictures",
+    "title": "Moving Pictures",
+    "artist": "Rush",
+    "year": 1981,
+    "genres": [
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "fleetwood-mac--fleetwood-mac",
+    "title": "Fleetwood Mac",
+    "artist": "Fleetwood Mac",
+    "year": 1975,
+    "genres": [
+      "Rock",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "red-hot-chili-peppers--blood-sugar-sex-magik",
+    "title": "Blood Sugar Sex Magik",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1991,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "soundgarden--superunknown",
+    "title": "Superunknown",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-smashing-pumpkins--siamese-dream",
+    "title": "Siamese Dream",
+    "artist": "The Smashing Pumpkins",
+    "year": 1993,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "jeff-buckley--grace",
+    "title": "Grace",
+    "artist": "Jeff Buckley",
+    "year": 1994,
+    "genres": [
+      "Rock",
+      "Folk"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "muse--absolution",
+    "title": "Absolution",
+    "artist": "Muse",
+    "year": 2003,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "kings-of-leon--only-by-the-night",
+    "title": "Only by the Night",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "genres": [
+      "Rock",
+      "Indie"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-white-stripes--white-blood-cells",
+    "title": "White Blood Cells",
+    "artist": "The White Stripes",
+    "year": 2001,
+    "genres": [
+      "Rock",
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "linkin-park--minutes-to-midnight",
+    "title": "Minutes to Midnight",
+    "artist": "Linkin Park",
+    "year": 2007,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "fall-out-boy--infinity-on-high",
+    "title": "Infinity on High",
+    "artist": "Fall Out Boy",
+    "year": 2007,
+    "genres": [
+      "Rock",
+      "Punk"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "twenty-one-pilots--vessel",
+    "title": "Vessel",
+    "artist": "Twenty One Pilots",
+    "year": 2013,
+    "genres": [
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "radiohead--ok-computer",
+    "title": "OK Computer",
+    "artist": "Radiohead",
+    "year": 1997,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "talking-heads--remain-in-light",
+    "title": "Remain in Light",
+    "artist": "Talking Heads",
+    "year": 1980,
+    "genres": [
+      "Rock",
+      "Alternative"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "pixies--doolittle",
+    "title": "Doolittle",
+    "artist": "Pixies",
+    "year": 1989,
+    "genres": [
+      "Alternative",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "my-bloody-valentine--loveless",
+    "title": "Loveless",
+    "artist": "My Bloody Valentine",
+    "year": 1991,
+    "genres": [
+      "Alternative",
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "r-e-m--automatic-for-the-people",
+    "title": "Automatic for the People",
+    "artist": "R.E.M.",
+    "year": 1992,
+    "genres": [
+      "Alternative",
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "arctic-monkeys--tranquility-base-hotel-casino",
+    "title": "Tranquility Base Hotel & Casino",
+    "artist": "Arctic Monkeys",
+    "year": 2018,
+    "genres": [
+      "Indie",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "tame-impala--innerspeaker",
+    "title": "InnerSpeaker",
+    "artist": "Tame Impala",
+    "year": 2010,
+    "genres": [
+      "Indie",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "vampire-weekend--modern-vampires-of-the-city",
+    "title": "Modern Vampires of the City",
+    "artist": "Vampire Weekend",
+    "year": 2013,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-1975--the-1975",
+    "title": "The 1975",
+    "artist": "The 1975",
+    "year": 2013,
+    "genres": [
+      "Indie",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "boygenius--the-record",
+    "title": "the record",
+    "artist": "boygenius",
+    "year": 2023,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "sufjan-stevens--carrie-lowell",
+    "title": "Carrie & Lowell",
+    "artist": "Sufjan Stevens",
+    "year": 2015,
+    "genres": [
+      "Folk",
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-national--boxer",
+    "title": "Boxer",
+    "artist": "The National",
+    "year": 2007,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "mgmt--little-dark-age",
+    "title": "Little Dark Age",
+    "artist": "MGMT",
+    "year": 2018,
+    "genres": [
+      "Indie",
+      "Electronic"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "alvvays--alvvays",
+    "title": "Alvvays",
+    "artist": "Alvvays",
+    "year": 2014,
+    "genres": [
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "neutral-milk-hotel--in-the-aeroplane-over-the-sea",
+    "title": "In the Aeroplane Over the Sea",
+    "artist": "Neutral Milk Hotel",
+    "year": 1998,
+    "genres": [
+      "Indie",
+      "Folk"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-shins--oh-inverted-world",
+    "title": "Oh, Inverted World",
+    "artist": "The Shins",
+    "year": 2001,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-killers--sam-s-town",
+    "title": "Sam's Town",
+    "artist": "The Killers",
+    "year": 2006,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "glass-animals--dreamland",
+    "title": "Dreamland",
+    "artist": "Glass Animals",
+    "year": 2020,
+    "genres": [
+      "Indie",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "florence-the-machine--lungs",
+    "title": "Lungs",
+    "artist": "Florence + the Machine",
+    "year": 2009,
+    "genres": [
+      "Indie",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "clairo--sling",
+    "title": "Sling",
+    "artist": "Clairo",
+    "year": 2021,
+    "genres": [
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "japanese-breakfast--jubilee",
+    "title": "Jubilee",
+    "artist": "Japanese Breakfast",
+    "year": 2021,
+    "genres": [
+      "Indie"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "fontaines-d-c--romance",
+    "title": "Romance",
+    "artist": "Fontaines D.C.",
+    "year": 2024,
+    "genres": [
+      "Indie",
+      "Rock"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "cigarettes-after-sex--cigarettes-after-sex",
+    "title": "Cigarettes After Sex",
+    "artist": "Cigarettes After Sex",
+    "year": 2017,
+    "genres": [
+      "Indie"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "gorillaz--gorillaz",
+    "title": "Gorillaz",
+    "artist": "Gorillaz",
+    "year": 2001,
+    "genres": [
+      "Alternative",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-neighbourhood--i-love-you",
+    "title": "I Love You.",
+    "artist": "The Neighbourhood",
+    "year": 2013,
+    "genres": [
+      "Indie",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "justice--cross",
+    "title": "Cross",
+    "artist": "Justice",
+    "year": 2007,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "†",
+      "Justice Cross"
+    ]
+  },
+  {
+    "id": "jamie-xx--in-colour",
+    "title": "In Colour",
+    "artist": "Jamie xx",
+    "year": 2015,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "flume--flume",
+    "title": "Flume",
+    "artist": "Flume",
+    "year": 2012,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "avicii--stories",
+    "title": "Stories",
+    "artist": "Avicii",
+    "year": 2015,
+    "genres": [
+      "Electronic",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-prodigy--the-fat-of-the-land",
+    "title": "The Fat of the Land",
+    "artist": "The Prodigy",
+    "year": 1997,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "porter-robinson--worlds",
+    "title": "Worlds",
+    "artist": "Porter Robinson",
+    "year": 2014,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "grimes--visions",
+    "title": "Visions",
+    "artist": "Grimes",
+    "year": 2012,
+    "genres": [
+      "Electronic",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "jon-hopkins--immunity",
+    "title": "Immunity",
+    "artist": "Jon Hopkins",
+    "year": 2013,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "portishead--dummy",
+    "title": "Dummy",
+    "artist": "Portishead",
+    "year": 1994,
+    "genres": [
+      "Electronic",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "toro-y-moi--anything-in-return",
+    "title": "Anything in Return",
+    "artist": "Toro y Moi",
+    "year": 2013,
+    "genres": [
+      "Electronic",
+      "Indie"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "underworld--dubnobasswithmyheadman",
+    "title": "dubnobasswithmyheadman",
+    "artist": "Underworld",
+    "year": 1994,
+    "genres": [
+      "Electronic"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "black-sabbath--paranoid",
+    "title": "Paranoid",
+    "artist": "Black Sabbath",
+    "year": 1970,
+    "genres": [
+      "Metal",
+      "Rock"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "megadeth--rust-in-peace",
+    "title": "Rust in Peace",
+    "artist": "Megadeth",
+    "year": 1990,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "tool--fear-inoculum",
+    "title": "Fear Inoculum",
+    "artist": "Tool",
+    "year": 2019,
+    "genres": [
+      "Metal",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "slipknot--slipknot",
+    "title": "Slipknot",
+    "artist": "Slipknot",
+    "year": 1999,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "avenged-sevenfold--city-of-evil",
+    "title": "City of Evil",
+    "artist": "Avenged Sevenfold",
+    "year": 2005,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "bring-me-the-horizon--sempiternal",
+    "title": "Sempiternal",
+    "artist": "Bring Me the Horizon",
+    "year": 2013,
+    "genres": [
+      "Metal",
+      "Alternative"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "ozzy-osbourne--blizzard-of-ozz",
+    "title": "Blizzard of Ozz",
+    "artist": "Ozzy Osbourne",
+    "year": 1980,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "disturbed--the-sickness",
+    "title": "The Sickness",
+    "artist": "Disturbed",
+    "year": 2000,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "opeth--blackwater-park",
+    "title": "Blackwater Park",
+    "artist": "Opeth",
+    "year": 2001,
+    "genres": [
+      "Metal"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "the-clash--the-clash",
+    "title": "The Clash",
+    "artist": "The Clash",
+    "year": 1977,
+    "genres": [
+      "Punk",
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "green-day--american-idiot",
+    "title": "American Idiot",
+    "artist": "Green Day",
+    "year": 2004,
+    "genres": [
+      "Punk",
+      "Rock"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "blink-182--blink-182",
+    "title": "blink-182",
+    "artist": "blink-182",
+    "year": 2003,
+    "genres": [
+      "Punk",
+      "Alternative"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "rancid--and-out-come-the-wolves",
+    "title": "...And Out Come the Wolves",
+    "artist": "Rancid",
+    "year": 1995,
+    "genres": [
+      "Punk"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "paramore--riot",
+    "title": "Riot!",
+    "artist": "Paramore",
+    "year": 2007,
+    "genres": [
+      "Punk",
+      "Alternative"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "fall-out-boy--take-this-to-your-grave",
+    "title": "Take This to Your Grave",
+    "artist": "Fall Out Boy",
+    "year": 2003,
+    "genres": [
+      "Punk"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "sublime--40oz-to-freedom",
+    "title": "40oz. to Freedom",
+    "artist": "Sublime",
+    "year": 1992,
+    "genres": [
+      "Punk",
+      "Reggae"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "minor-threat--out-of-step",
+    "title": "Out of Step",
+    "artist": "Minor Threat",
+    "year": 1983,
+    "genres": [
+      "Punk"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "dolly-parton--coat-of-many-colors",
+    "title": "Coat of Many Colors",
+    "artist": "Dolly Parton",
+    "year": 1971,
+    "genres": [
+      "Country"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "kacey-musgraves--star-crossed",
+    "title": "star-crossed",
+    "artist": "Kacey Musgraves",
+    "year": 2021,
+    "genres": [
+      "Country",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "zach-bryan--zach-bryan",
+    "title": "Zach Bryan",
+    "artist": "Zach Bryan",
+    "year": 2023,
+    "genres": [
+      "Country"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "morgan-wallen--i-m-the-problem",
+    "title": "I'm the Problem",
+    "artist": "Morgan Wallen",
+    "year": 2025,
+    "genres": [
+      "Country"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "tyler-childers--purgatory",
+    "title": "Purgatory",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genres": [
+      "Country"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "carrie-underwood--some-hearts",
+    "title": "Some Hearts",
+    "artist": "Carrie Underwood",
+    "year": 2005,
+    "genres": [
+      "Country",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "orville-peck--pony",
+    "title": "Pony",
+    "artist": "Orville Peck",
+    "year": 2019,
+    "genres": [
+      "Country"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "simon-garfunkel--bridge-over-troubled-water",
+    "title": "Bridge Over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "year": 1970,
+    "genres": [
+      "Folk"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "cat-stevens--tea-for-the-tillerman",
+    "title": "Tea for the Tillerman",
+    "artist": "Cat Stevens",
+    "year": 1970,
+    "genres": [
+      "Folk"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "the-lumineers--cleopatra",
+    "title": "Cleopatra",
+    "artist": "The Lumineers",
+    "year": 2016,
+    "genres": [
+      "Folk",
+      "Indie"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "elliott-smith--either-or",
+    "title": "Either/Or",
+    "artist": "Elliott Smith",
+    "year": 1997,
+    "genres": [
+      "Folk",
+      "Indie"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "van-morrison--moondance",
+    "title": "Moondance",
+    "artist": "Van Morrison",
+    "year": 1970,
+    "genres": [
+      "Folk",
+      "Rock"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "john-coltrane--blue-train",
+    "title": "Blue Train",
+    "artist": "John Coltrane",
+    "year": 1958,
+    "genres": [
+      "Jazz"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "miles-davis--bitches-brew",
+    "title": "Bitches Brew",
+    "artist": "Miles Davis",
+    "year": 1970,
+    "genres": [
+      "Jazz"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "norah-jones--come-away-with-me",
+    "title": "Come Away with Me",
+    "artist": "Norah Jones",
+    "year": 2002,
+    "genres": [
+      "Jazz",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "bob-marley-the-wailers--uprising",
+    "title": "Uprising",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genres": [
+      "Reggae"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "ub40--labour-of-love",
+    "title": "Labour of Love",
+    "artist": "UB40",
+    "year": 1983,
+    "genres": [
+      "Reggae"
+    ],
+    "popularity": 5,
+    "aliases": []
+  }
+]

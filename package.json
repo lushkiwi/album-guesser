@@ -1,0 +1,25 @@
+{
+  "name": "album-guesser",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node src/lib/__check__.mjs",
+    "data:validate": "node scripts/validate-albums.mjs data/raw/*.json",
+    "data:merge": "node scripts/merge-albums.mjs",
+    "data:art": "node scripts/resolve-art.mjs",
+    "data:expand": "node scripts/expand-deezer.mjs",
+    "data": "npm run data:merge && npm run data:art"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.20"
+  }
+}

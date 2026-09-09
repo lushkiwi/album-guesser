@@ -1,0 +1,211 @@
+/* Spotify 2023+ shell: rounded panels floating on black, fixed "now playing" bar. */
+
+.app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--bottom-bar-h);
+}
+
+.shell {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  gap: var(--gap);
+  padding: var(--gap);
+}
+
+.panel {
+  background: var(--bg-base);
+  border-radius: var(--radius);
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 0;
+}
+
+.sidebar {
+  padding: 0;
+}
+
+.sidebar__inner {
+  padding: 20px 16px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.sidebar__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sidebar__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-base);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-group__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.filter-group__label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-subdued);
+}
+
+.pool-count {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pool-count__value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.pool-count__value--empty {
+  color: var(--error);
+}
+
+.pool-count__note {
+  font-size: 13px;
+  color: var(--text-subdued);
+}
+
+/* ---------------------------------------------------------------- main */
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
+
+.main__body {
+  flex: 1 0 auto; /* grow, but let the panel scroll instead of squashing content */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px 40px;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.game__controls {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.game__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-subdued);
+  max-width: 420px;
+}
+
+.empty-state h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text-base);
+}
+
+/* ------------------------------------------------------------ responsive */
+
+.filters-toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .app {
+    height: auto;
+    min-height: 100%;
+  }
+
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+
+  .panel {
+    overflow: visible;
+  }
+
+  .sidebar__inner {
+    padding: 12px 14px 20px;
+  }
+
+  .filters-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--bg-base);
+    border-radius: var(--radius);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-base);
+  }
+
+  .sidebar--collapsed .sidebar__inner {
+    display: none;
+  }
+
+  .main__body {
+    padding: 20px 16px 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  html,
+  body,
+  #root {
+    height: auto;
+  }
+}

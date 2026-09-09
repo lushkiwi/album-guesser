@@ -1,0 +1,1156 @@
+[
+  {
+    "id": "olivia-rodrigo--guts",
+    "title": "GUTS",
+    "artist": "Olivia Rodrigo",
+    "year": 2023,
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Guts"
+    ]
+  },
+  {
+    "id": "chappell-roan--the-rise-and-fall-of-a-midwest-princess",
+    "title": "The Rise and Fall of a Midwest Princess",
+    "artist": "Chappell Roan",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Midwest Princess"
+    ]
+  },
+  {
+    "id": "taylor-swift--1989-taylor-s-version",
+    "title": "1989 (Taylor's Version)",
+    "artist": "Taylor Swift",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--speak-now-taylor-s-version",
+    "title": "Speak Now (Taylor's Version)",
+    "artist": "Taylor Swift",
+    "year": 2023,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "miley-cyrus--endless-summer-vacation",
+    "title": "Endless Summer Vacation",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "troye-sivan--something-to-give-each-other",
+    "title": "Something to Give Each Other",
+    "artist": "Troye Sivan",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "tate-mcrae--think-later",
+    "title": "THINK LATER",
+    "artist": "Tate McRae",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Think Later"
+    ]
+  },
+  {
+    "id": "lana-del-rey--did-you-know-that-there-s-a-tunnel-under-ocean-blvd",
+    "title": "Did You Know That There's a Tunnel Under Ocean Blvd",
+    "artist": "Lana Del Rey",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Ocean Blvd"
+    ]
+  },
+  {
+    "id": "renee-rapp--snow-angel",
+    "title": "Snow Angel",
+    "artist": "Reneé Rapp",
+    "year": 2023,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "charli-xcx--brat",
+    "title": "BRAT",
+    "artist": "Charli xcx",
+    "year": 2024,
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "brat"
+    ]
+  },
+  {
+    "id": "sabrina-carpenter--short-n-sweet",
+    "title": "Short n' Sweet",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Short n Sweet"
+    ]
+  },
+  {
+    "id": "billie-eilish--hit-me-hard-and-soft",
+    "title": "HIT ME HARD AND SOFT",
+    "artist": "Billie Eilish",
+    "year": 2024,
+    "genres": [
+      "Pop",
+      "Alternative"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "Hit Me Hard and Soft"
+    ]
+  },
+  {
+    "id": "taylor-swift--the-tortured-poets-department",
+    "title": "The Tortured Poets Department",
+    "artist": "Taylor Swift",
+    "year": 2024,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 10,
+    "aliases": [
+      "TTPD"
+    ]
+  },
+  {
+    "id": "ariana-grande--eternal-sunshine",
+    "title": "eternal sunshine",
+    "artist": "Ariana Grande",
+    "year": 2024,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Eternal Sunshine"
+    ]
+  },
+  {
+    "id": "beyonce--cowboy-carter",
+    "title": "COWBOY CARTER",
+    "artist": "Beyoncé",
+    "year": 2024,
+    "genres": [
+      "Pop",
+      "Country"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Cowboy Carter"
+    ]
+  },
+  {
+    "id": "dua-lipa--radical-optimism",
+    "title": "Radical Optimism",
+    "artist": "Dua Lipa",
+    "year": 2024,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "gracie-abrams--the-secret-of-us",
+    "title": "The Secret of Us",
+    "artist": "Gracie Abrams",
+    "year": 2024,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lady-gaga--mayhem",
+    "title": "MAYHEM",
+    "artist": "Lady Gaga",
+    "year": 2025,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Mayhem"
+    ]
+  },
+  {
+    "id": "sabrina-carpenter--man-s-best-friend",
+    "title": "Man's Best Friend",
+    "artist": "Sabrina Carpenter",
+    "year": 2025,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lorde--virgin",
+    "title": "Virgin",
+    "artist": "Lorde",
+    "year": 2025,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "tate-mcrae--so-close-to-what",
+    "title": "So Close to What",
+    "artist": "Tate McRae",
+    "year": 2025,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "taylor-swift--the-life-of-a-showgirl",
+    "title": "The Life of a Showgirl",
+    "artist": "Taylor Swift",
+    "year": 2025,
+    "genres": [
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-weeknd--hurry-up-tomorrow",
+    "title": "Hurry Up Tomorrow",
+    "artist": "The Weeknd",
+    "year": 2025,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "amy-winehouse--frank",
+    "title": "Frank",
+    "artist": "Amy Winehouse",
+    "year": 2003,
+    "genres": [
+      "Soul",
+      "Jazz"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "amy-winehouse--back-to-black",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "genres": [
+      "Soul",
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "giveon--give-or-take",
+    "title": "Give or Take",
+    "artist": "Giveon",
+    "year": 2022,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "omar-apollo--ivory",
+    "title": "Ivory",
+    "artist": "Omar Apollo",
+    "year": 2022,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "victoria-monet--jaguar-ii",
+    "title": "JAGUAR II",
+    "artist": "Victoria Monét",
+    "year": 2023,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Jaguar II"
+    ]
+  },
+  {
+    "id": "pinkpantheress--heaven-knows",
+    "title": "Heaven knows",
+    "artist": "PinkPantheress",
+    "year": 2023,
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Heaven Knows"
+    ]
+  },
+  {
+    "id": "kali-uchis--red-moon-in-venus",
+    "title": "Red Moon In Venus",
+    "artist": "Kali Uchis",
+    "year": 2023,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "daniel-caesar--never-enough",
+    "title": "NEVER ENOUGH",
+    "artist": "Daniel Caesar",
+    "year": 2023,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Never Enough"
+    ]
+  },
+  {
+    "id": "tems--born-in-the-wild",
+    "title": "Born in the Wild",
+    "artist": "Tems",
+    "year": 2024,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "exo--exodus",
+    "title": "EXODUS",
+    "artist": "EXO",
+    "year": 2015,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": [
+      "Exodus"
+    ]
+  },
+  {
+    "id": "bigbang--made",
+    "title": "MADE",
+    "artist": "BIGBANG",
+    "year": 2016,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": [
+      "Made"
+    ]
+  },
+  {
+    "id": "red-velvet--perfect-velvet",
+    "title": "Perfect Velvet",
+    "artist": "Red Velvet",
+    "year": 2017,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "bts--love-yourself-tear",
+    "title": "Love Yourself: Tear",
+    "artist": "BTS",
+    "year": 2018,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "bts--love-yourself-answer",
+    "title": "Love Yourself: Answer",
+    "artist": "BTS",
+    "year": 2018,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "twice--eyes-wide-open",
+    "title": "Eyes Wide Open",
+    "artist": "TWICE",
+    "year": 2020,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": []
+  },
+  {
+    "id": "blackpink--the-album",
+    "title": "THE ALBUM",
+    "artist": "BLACKPINK",
+    "year": 2020,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "The Album"
+    ]
+  },
+  {
+    "id": "bts--be",
+    "title": "BE",
+    "artist": "BTS",
+    "year": 2020,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "itzy--crazy-in-love",
+    "title": "CRAZY IN LOVE",
+    "artist": "ITZY",
+    "year": 2021,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": [
+      "Crazy in Love"
+    ]
+  },
+  {
+    "id": "newjeans--new-jeans",
+    "title": "New Jeans",
+    "artist": "NewJeans",
+    "year": 2022,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "blackpink--born-pink",
+    "title": "BORN PINK",
+    "artist": "BLACKPINK",
+    "year": 2022,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Born Pink"
+    ]
+  },
+  {
+    "id": "stray-kids--oddinary",
+    "title": "ODDINARY",
+    "artist": "Stray Kids",
+    "year": 2022,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Oddinary"
+    ]
+  },
+  {
+    "id": "g-i-dle--i-never-die",
+    "title": "I NEVER DIE",
+    "artist": "(G)I-DLE",
+    "year": 2022,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": [
+      "I Never Die"
+    ]
+  },
+  {
+    "id": "newjeans--get-up",
+    "title": "Get Up",
+    "artist": "NewJeans",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "le-sserafim--unforgiven",
+    "title": "UNFORGIVEN",
+    "artist": "LE SSERAFIM",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Unforgiven"
+    ]
+  },
+  {
+    "id": "seventeen--fml",
+    "title": "FML",
+    "artist": "SEVENTEEN",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "ive--i-ve-ive",
+    "title": "I'VE IVE",
+    "artist": "IVE",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Ive Ive"
+    ]
+  },
+  {
+    "id": "tomorrow-x-together--the-name-chapter-temptation",
+    "title": "The Name Chapter: TEMPTATION",
+    "artist": "TOMORROW X TOGETHER",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 5,
+    "aliases": [
+      "TXT Temptation"
+    ]
+  },
+  {
+    "id": "jung-kook--golden",
+    "title": "GOLDEN",
+    "artist": "Jung Kook",
+    "year": 2023,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Golden"
+    ]
+  },
+  {
+    "id": "aespa--armageddon",
+    "title": "Armageddon",
+    "artist": "aespa",
+    "year": 2024,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "rose--rosie",
+    "title": "rosie",
+    "artist": "ROSÉ",
+    "year": 2024,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Rosie"
+    ]
+  },
+  {
+    "id": "lisa--alter-ego",
+    "title": "Alter Ego",
+    "artist": "LISA",
+    "year": 2025,
+    "genres": [
+      "K-Pop",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "selena--amor-prohibido",
+    "title": "Amor Prohibido",
+    "artist": "Selena",
+    "year": 1994,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "buena-vista-social-club--buena-vista-social-club",
+    "title": "Buena Vista Social Club",
+    "artist": "Buena Vista Social Club",
+    "year": 1997,
+    "genres": [
+      "Latin"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "shakira--laundry-service",
+    "title": "Laundry Service",
+    "artist": "Shakira",
+    "year": 2001,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "daddy-yankee--barrio-fino",
+    "title": "Barrio Fino",
+    "artist": "Daddy Yankee",
+    "year": 2004,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "ozuna--odisea",
+    "title": "Odisea",
+    "artist": "Ozuna",
+    "year": 2017,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "j-balvin--vibras",
+    "title": "Vibras",
+    "artist": "J Balvin",
+    "year": 2018,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "rosalia--el-mal-querer",
+    "title": "EL MAL QUERER",
+    "artist": "Rosalía",
+    "year": 2018,
+    "genres": [
+      "Latin"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "El Mal Querer"
+    ]
+  },
+  {
+    "id": "bad-bunny--x-100pre",
+    "title": "X 100PRE",
+    "artist": "Bad Bunny",
+    "year": 2018,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "X100PRE",
+      "Por Siempre"
+    ]
+  },
+  {
+    "id": "j-balvin-bad-bunny--oasis",
+    "title": "OASIS",
+    "artist": "J Balvin & Bad Bunny",
+    "year": 2019,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Oasis"
+    ]
+  },
+  {
+    "id": "bad-bunny--yhlqmdlg",
+    "title": "YHLQMDLG",
+    "artist": "Bad Bunny",
+    "year": 2020,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Yo Hago Lo Que Me Da La Gana"
+    ]
+  },
+  {
+    "id": "bad-bunny--el-ultimo-tour-del-mundo",
+    "title": "El Último Tour Del Mundo",
+    "artist": "Bad Bunny",
+    "year": 2020,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "El Ultimo Tour Del Mundo"
+    ]
+  },
+  {
+    "id": "kali-uchis--sin-miedo-del-amor-y-otros-demonios",
+    "title": "Sin Miedo (del Amor y Otros Demonios) ∞",
+    "artist": "Kali Uchis",
+    "year": 2020,
+    "genres": [
+      "Latin",
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Sin Miedo"
+    ]
+  },
+  {
+    "id": "karol-g--kg0516",
+    "title": "KG0516",
+    "artist": "KAROL G",
+    "year": 2021,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Karol G KG0516"
+    ]
+  },
+  {
+    "id": "rosalia--motomami",
+    "title": "MOTOMAMI",
+    "artist": "Rosalía",
+    "year": 2022,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Motomami"
+    ]
+  },
+  {
+    "id": "rauw-alejandro--saturno",
+    "title": "SATURNO",
+    "artist": "Rauw Alejandro",
+    "year": 2022,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Saturno"
+    ]
+  },
+  {
+    "id": "karol-g--manana-sera-bonito",
+    "title": "MAÑANA SERÁ BONITO",
+    "artist": "KAROL G",
+    "year": 2023,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Manana Sera Bonito"
+    ]
+  },
+  {
+    "id": "peso-pluma--genesis",
+    "title": "GÉNESIS",
+    "artist": "Peso Pluma",
+    "year": 2023,
+    "genres": [
+      "Latin"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Genesis"
+    ]
+  },
+  {
+    "id": "bad-bunny--nadie-sabe-lo-que-va-a-pasar-manana",
+    "title": "Nadie Sabe Lo Que Va a Pasar Mañana",
+    "artist": "Bad Bunny",
+    "year": 2023,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Nadie Sabe"
+    ]
+  },
+  {
+    "id": "shakira--las-mujeres-ya-no-lloran",
+    "title": "Las Mujeres Ya No Lloran",
+    "artist": "Shakira",
+    "year": 2024,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "kali-uchis--orquideas",
+    "title": "ORQUÍDEAS",
+    "artist": "Kali Uchis",
+    "year": 2024,
+    "genres": [
+      "Latin",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Orquideas"
+    ]
+  },
+  {
+    "id": "bad-bunny--debi-tirar-mas-fotos",
+    "title": "DeBÍ TiRAR MáS FOToS",
+    "artist": "Bad Bunny",
+    "year": 2025,
+    "genres": [
+      "Latin",
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Debi Tirar Mas Fotos",
+      "DTMF"
+    ]
+  },
+  {
+    "id": "rosalia--lux",
+    "title": "LUX",
+    "artist": "Rosalía",
+    "year": 2025,
+    "genres": [
+      "Latin"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Lux"
+    ]
+  },
+  {
+    "id": "various-artists--high-school-musical",
+    "title": "High School Musical",
+    "artist": "Various Artists",
+    "year": 2006,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--twilight",
+    "title": "Twilight",
+    "artist": "Various Artists",
+    "year": 2008,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--frozen",
+    "title": "Frozen",
+    "artist": "Various Artists",
+    "year": 2013,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--guardians-of-the-galaxy-awesome-mix-vol-1",
+    "title": "Guardians of the Galaxy: Awesome Mix Vol. 1",
+    "artist": "Various Artists",
+    "year": 2014,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Awesome Mix Vol 1"
+    ]
+  },
+  {
+    "id": "original-broadway-cast-of-hamilton--hamilton",
+    "title": "Hamilton",
+    "artist": "Original Broadway Cast of Hamilton",
+    "year": 2015,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Hamilton: An American Musical"
+    ]
+  },
+  {
+    "id": "various-artists--moana",
+    "title": "Moana",
+    "artist": "Various Artists",
+    "year": 2016,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--la-la-land",
+    "title": "La La Land",
+    "artist": "Various Artists",
+    "year": 2016,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--the-greatest-showman",
+    "title": "The Greatest Showman",
+    "artist": "Various Artists",
+    "year": 2017,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "kendrick-lamar--black-panther-the-album",
+    "title": "Black Panther: The Album",
+    "artist": "Kendrick Lamar",
+    "year": 2018,
+    "genres": [
+      "Soundtrack",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Black Panther"
+    ]
+  },
+  {
+    "id": "various-artists--spider-man-into-the-spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "artist": "Various Artists",
+    "year": 2018,
+    "genres": [
+      "Soundtrack",
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Into the Spider-Verse"
+    ]
+  },
+  {
+    "id": "lady-gaga-bradley-cooper--a-star-is-born",
+    "title": "A Star Is Born",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--encanto",
+    "title": "Encanto",
+    "artist": "Various Artists",
+    "year": 2021,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "various-artists--barbie-the-album",
+    "title": "Barbie The Album",
+    "artist": "Various Artists",
+    "year": 2023,
+    "genres": [
+      "Soundtrack",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Barbie"
+    ]
+  },
+  {
+    "id": "various-artists--wicked-the-soundtrack",
+    "title": "Wicked: The Soundtrack",
+    "artist": "Various Artists",
+    "year": 2024,
+    "genres": [
+      "Soundtrack"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Wicked"
+    ]
+  },
+  {
+    "id": "various-artists--kpop-demon-hunters",
+    "title": "KPop Demon Hunters",
+    "artist": "Various Artists",
+    "year": 2025,
+    "genres": [
+      "Soundtrack",
+      "K-Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  }
+]

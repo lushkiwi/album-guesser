@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "21-savage--i-am-i-was",
+    "title": "i am > i was",
+    "artist": "21 Savage",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "i am greater than i was"
+    ]
+  },
+  {
+    "id": "juice-wrld--goodbye-good-riddance",
+    "title": "Goodbye & Good Riddance",
+    "artist": "Juice WRLD",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "xxxtentacion--question",
+    "title": "?",
+    "artist": "XXXTENTACION",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Question Mark"
+    ]
+  },
+  {
+    "id": "jid--dicaprio-2",
+    "title": "DiCaprio 2",
+    "artist": "JID",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "post-malone--beerbongs-bentleys",
+    "title": "beerbongs & bentleys",
+    "artist": "Post Malone",
+    "year": 2018,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Beerbongs and Bentleys"
+    ]
+  },
+  {
+    "id": "kanye-west--jesus-is-king",
+    "title": "Jesus Is King",
+    "artist": "Kanye West",
+    "year": 2019,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "young-thug--so-much-fun",
+    "title": "So Much Fun",
+    "artist": "Young Thug",
+    "year": 2019,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "roddy-ricch--please-excuse-me-for-being-antisocial",
+    "title": "Please Excuse Me for Being Antisocial",
+    "artist": "Roddy Ricch",
+    "year": 2019,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "mac-miller--circles",
+    "title": "Circles",
+    "artist": "Mac Miller",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "lil-uzi-vert--eternal-atake",
+    "title": "Eternal Atake",
+    "artist": "Lil Uzi Vert",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "playboi-carti--whole-lotta-red",
+    "title": "Whole Lotta Red",
+    "artist": "Playboi Carti",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "WLR"
+    ]
+  },
+  {
+    "id": "21-savage-metro-boomin--savage-mode-ii",
+    "title": "SAVAGE MODE II",
+    "artist": "21 Savage & Metro Boomin",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Savage Mode 2"
+    ]
+  },
+  {
+    "id": "lil-baby--my-turn",
+    "title": "My Turn",
+    "artist": "Lil Baby",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "run-the-jewels--rtj4",
+    "title": "RTJ4",
+    "artist": "Run the Jewels",
+    "year": 2020,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Run the Jewels 4"
+    ]
+  },
+  {
+    "id": "kanye-west--donda",
+    "title": "Donda",
+    "artist": "Kanye West",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "drake--certified-lover-boy",
+    "title": "Certified Lover Boy",
+    "artist": "Drake",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "CLB"
+    ]
+  },
+  {
+    "id": "tyler-the-creator--call-me-if-you-get-lost",
+    "title": "Call Me If You Get Lost",
+    "artist": "Tyler, The Creator",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "CMIYGL"
+    ]
+  },
+  {
+    "id": "baby-keem--the-melodic-blue",
+    "title": "The Melodic Blue",
+    "artist": "Baby Keem",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "j-cole--the-off-season",
+    "title": "The Off-Season",
+    "artist": "J. Cole",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "lil-nas-x--montero",
+    "title": "MONTERO",
+    "artist": "Lil Nas X",
+    "year": 2021,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Montero"
+    ]
+  },
+  {
+    "id": "kendrick-lamar--mr-morale-the-big-steppers",
+    "title": "Mr. Morale & The Big Steppers",
+    "artist": "Kendrick Lamar",
+    "year": 2022,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Mr Morale and the Big Steppers"
+    ]
+  },
+  {
+    "id": "drake-21-savage--her-loss",
+    "title": "Her Loss",
+    "artist": "Drake & 21 Savage",
+    "year": 2022,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "jid--the-forever-story",
+    "title": "The Forever Story",
+    "artist": "JID",
+    "year": 2022,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "metro-boomin--heroes-villains",
+    "title": "HEROES & VILLAINS",
+    "artist": "Metro Boomin",
+    "year": 2022,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Heroes and Villains"
+    ]
+  },
+  {
+    "id": "megan-thee-stallion--traumazine",
+    "title": "Traumazine",
+    "artist": "Megan Thee Stallion",
+    "year": 2022,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "travis-scott--utopia",
+    "title": "UTOPIA",
+    "artist": "Travis Scott",
+    "year": 2023,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Utopia"
+    ]
+  },
+  {
+    "id": "drake--for-all-the-dogs",
+    "title": "For All the Dogs",
+    "artist": "Drake",
+    "year": 2023,
+    "genres": [
+      "Hip-Hop",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "nicki-minaj--pink-friday-2",
+    "title": "Pink Friday 2",
+    "artist": "Nicki Minaj",
+    "year": 2023,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "doja-cat--scarlet",
+    "title": "Scarlet",
+    "artist": "Doja Cat",
+    "year": 2023,
+    "genres": [
+      "Hip-Hop",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "kendrick-lamar--gnx",
+    "title": "GNX",
+    "artist": "Kendrick Lamar",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 10,
+    "aliases": []
+  },
+  {
+    "id": "tyler-the-creator--chromakopia",
+    "title": "CHROMAKOPIA",
+    "artist": "Tyler, The Creator",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Chromakopia"
+    ]
+  },
+  {
+    "id": "future-metro-boomin--we-don-t-trust-you",
+    "title": "WE DON'T TRUST YOU",
+    "artist": "Future & Metro Boomin",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "We Dont Trust You"
+    ]
+  },
+  {
+    "id": "doechii--alligator-bites-never-heal",
+    "title": "Alligator Bites Never Heal",
+    "artist": "Doechii",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "ice-spice--y2k",
+    "title": "Y2K!",
+    "artist": "Ice Spice",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Y2K"
+    ]
+  },
+  {
+    "id": "kanye-west-ty-dolla-ign--vultures-1",
+    "title": "VULTURES 1",
+    "artist": "Kanye West & Ty Dolla $ign",
+    "year": 2024,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Vultures"
+    ]
+  },
+  {
+    "id": "playboi-carti--music",
+    "title": "MUSIC",
+    "artist": "Playboi Carti",
+    "year": 2025,
+    "genres": [
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "I Am Music"
+    ]
+  },
+  {
+    "id": "aretha-franklin--i-never-loved-a-man-the-way-i-love-you",
+    "title": "I Never Loved a Man the Way I Love You",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genres": [
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "marvin-gaye--what-s-going-on",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "al-green--let-s-stay-together",
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "year": 1972,
+    "genres": [
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "stevie-wonder--innervisions",
+    "title": "Innervisions",
+    "artist": "Stevie Wonder",
+    "year": 1973,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "marvin-gaye--let-s-get-it-on",
+    "title": "Let's Get It On",
+    "artist": "Marvin Gaye",
+    "year": 1973,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "stevie-wonder--songs-in-the-key-of-life",
+    "title": "Songs in the Key of Life",
+    "artist": "Stevie Wonder",
+    "year": 1976,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "sade--diamond-life",
+    "title": "Diamond Life",
+    "artist": "Sade",
+    "year": 1984,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "mary-j-blige--my-life",
+    "title": "My Life",
+    "artist": "Mary J. Blige",
+    "year": 1994,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "tlc--crazysexycool",
+    "title": "CrazySexyCool",
+    "artist": "TLC",
+    "year": 1994,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "aaliyah--one-in-a-million",
+    "title": "One in a Million",
+    "artist": "Aaliyah",
+    "year": 1996,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "erykah-badu--baduizm",
+    "title": "Baduizm",
+    "artist": "Erykah Badu",
+    "year": 1997,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "destiny-s-child--the-writing-s-on-the-wall",
+    "title": "The Writing's on the Wall",
+    "artist": "Destiny's Child",
+    "year": 1999,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "d-angelo--voodoo",
+    "title": "Voodoo",
+    "artist": "D'Angelo",
+    "year": 2000,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "alicia-keys--songs-in-a-minor",
+    "title": "Songs in A Minor",
+    "artist": "Alicia Keys",
+    "year": 2001,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "aaliyah--aaliyah",
+    "title": "Aaliyah",
+    "artist": "Aaliyah",
+    "year": 2001,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "destiny-s-child--survivor",
+    "title": "Survivor",
+    "artist": "Destiny's Child",
+    "year": 2001,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "usher--8701",
+    "title": "8701",
+    "artist": "Usher",
+    "year": 2001,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "beyonce--dangerously-in-love",
+    "title": "Dangerously in Love",
+    "artist": "Beyoncé",
+    "year": 2003,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "beyonce--b-day",
+    "title": "B'Day",
+    "artist": "Beyoncé",
+    "year": 2006,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "beyonce--i-am-sasha-fierce",
+    "title": "I Am... Sasha Fierce",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Sasha Fierce"
+    ]
+  },
+  {
+    "id": "alicia-keys--the-diary-of-alicia-keys",
+    "title": "The Diary of Alicia Keys",
+    "artist": "Alicia Keys",
+    "year": 2003,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "usher--confessions",
+    "title": "Confessions",
+    "artist": "Usher",
+    "year": 2004,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "janelle-monae--the-archandroid",
+    "title": "The ArchAndroid",
+    "artist": "Janelle Monáe",
+    "year": 2010,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "janelle-monae--dirty-computer",
+    "title": "Dirty Computer",
+    "artist": "Janelle Monáe",
+    "year": 2018,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "the-weeknd--house-of-balloons",
+    "title": "House of Balloons",
+    "artist": "The Weeknd",
+    "year": 2011,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "chris-brown--f-a-m-e",
+    "title": "F.A.M.E.",
+    "artist": "Chris Brown",
+    "year": 2011,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "FAME"
+    ]
+  },
+  {
+    "id": "frank-ocean--nostalgia-ultra",
+    "title": "nostalgia, ULTRA",
+    "artist": "Frank Ocean",
+    "year": 2011,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Nostalgia Ultra"
+    ]
+  },
+  {
+    "id": "the-weeknd--trilogy",
+    "title": "Trilogy",
+    "artist": "The Weeknd",
+    "year": 2012,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "frank-ocean--channel-orange",
+    "title": "channel ORANGE",
+    "artist": "Frank Ocean",
+    "year": 2012,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Channel Orange"
+    ]
+  },
+  {
+    "id": "miguel--kaleidoscope-dream",
+    "title": "Kaleidoscope Dream",
+    "artist": "Miguel",
+    "year": 2012,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "bryson-tiller--t-r-a-p-s-o-u-l",
+    "title": "T R A P S O U L",
+    "artist": "Bryson Tiller",
+    "year": 2015,
+    "genres": [
+      "R&B",
+      "Hip-Hop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "Trapsoul",
+      "Trap Soul"
+    ]
+  },
+  {
+    "id": "leon-bridges--coming-home",
+    "title": "Coming Home",
+    "artist": "Leon Bridges",
+    "year": 2015,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "anderson-paak--malibu",
+    "title": "Malibu",
+    "artist": "Anderson .Paak",
+    "year": 2016,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "solange--a-seat-at-the-table",
+    "title": "A Seat at the Table",
+    "artist": "Solange",
+    "year": 2016,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "childish-gambino--awaken-my-love",
+    "title": "Awaken, My Love!",
+    "artist": "Childish Gambino",
+    "year": 2016,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": [
+      "Awaken My Love"
+    ]
+  },
+  {
+    "id": "michael-kiwanuka--love-hate",
+    "title": "Love & Hate",
+    "artist": "Michael Kiwanuka",
+    "year": 2016,
+    "genres": [
+      "Soul",
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": [
+      "Love and Hate"
+    ]
+  },
+  {
+    "id": "sza--ctrl",
+    "title": "Ctrl",
+    "artist": "SZA",
+    "year": 2017,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 9,
+    "aliases": [
+      "Control"
+    ]
+  },
+  {
+    "id": "daniel-caesar--freudian",
+    "title": "Freudian",
+    "artist": "Daniel Caesar",
+    "year": 2017,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "khalid--american-teen",
+    "title": "American Teen",
+    "artist": "Khalid",
+    "year": 2017,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "h-e-r--h-e-r",
+    "title": "H.E.R.",
+    "artist": "H.E.R.",
+    "year": 2017,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "kali-uchis--isolation",
+    "title": "Isolation",
+    "artist": "Kali Uchis",
+    "year": 2018,
+    "genres": [
+      "R&B",
+      "Latin"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "the-weeknd--my-dear-melancholy",
+    "title": "My Dear Melancholy,",
+    "artist": "The Weeknd",
+    "year": 2018,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "My Dear Melancholy"
+    ]
+  },
+  {
+    "id": "summer-walker--over-it",
+    "title": "Over It",
+    "artist": "Summer Walker",
+    "year": 2019,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "anderson-paak--ventura",
+    "title": "Ventura",
+    "artist": "Anderson .Paak",
+    "year": 2019,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 6,
+    "aliases": []
+  },
+  {
+    "id": "silk-sonic--an-evening-with-silk-sonic",
+    "title": "An Evening with Silk Sonic",
+    "artist": "Silk Sonic",
+    "year": 2021,
+    "genres": [
+      "R&B",
+      "Soul"
+    ],
+    "popularity": 9,
+    "aliases": []
+  },
+  {
+    "id": "summer-walker--still-over-it",
+    "title": "Still Over It",
+    "artist": "Summer Walker",
+    "year": 2021,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "pinkpantheress--to-hell-with-it",
+    "title": "to hell with it",
+    "artist": "PinkPantheress",
+    "year": 2021,
+    "genres": [
+      "R&B",
+      "Pop"
+    ],
+    "popularity": 7,
+    "aliases": [
+      "To Hell With It"
+    ]
+  },
+  {
+    "id": "steve-lacy--gemini-rights",
+    "title": "Gemini Rights",
+    "artist": "Steve Lacy",
+    "year": 2022,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 8,
+    "aliases": []
+  },
+  {
+    "id": "brent-faiyaz--wasteland",
+    "title": "Wasteland",
+    "artist": "Brent Faiyaz",
+    "year": 2022,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 7,
+    "aliases": []
+  },
+  {
+    "id": "sza--sos",
+    "title": "SOS",
+    "artist": "SZA",
+    "year": 2022,
+    "genres": [
+      "R&B"
+    ],
+    "popularity": 10,
+    "aliases": []
+  }
+]

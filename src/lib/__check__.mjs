@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { normalize, isCorrect, searchAlbums } from './match.js';
 import { buildPool, weightedPick, DIFFICULTY, describeFilters } from './pool.js';
 import { hintFor, titleBlanks } from './hints.js';
+import { shuffledQuadrants, visibleQuadrants, quadrantClip } from './reveal.js';
 
 let passed = 0;
 function check(name, fn) {
@@ -247,6 +248,18 @@ check('buildPool: curatedOnly drops auto-expanded albums but keeps ones without 
   ];
   assert.deepEqual(buildPool(mixed, { curatedOnly: false }).map((a) => a.id), ['c1', 'c2', 'a1']);
   assert.deepEqual(buildPool(mixed, { curatedOnly: true }).map((a) => a.id), ['c1', 'c2']);
+});
+
+check('reveal: one quadrant at start, +1 per wrong guess, all four once revealed', () => {
+  const order = shuffledQuadrants(() => 0.99); // deterministic permutation
+  assert.deepEqual([...order].sort(), [0, 1, 2, 3]);
+  assert.equal(visibleQuadrants(order, 0).length, 1);
+  assert.deepEqual(visibleQuadrants(order, 2), order.slice(0, 3));
+  assert.equal(visibleQuadrants(order, 9).length, 4);
+  assert.deepEqual(visibleQuadrants(order, 0, true), [0, 1, 2, 3]);
+  assert.deepEqual(visibleQuadrants(null, 1), [0, 1]); // bad order falls back safely
+  assert.equal(quadrantClip(0), 'inset(0 50% 50% 0)');
+  assert.equal(quadrantClip(3), 'inset(50% 0 0 50%)');
 });
 
 if (process.exitCode) {

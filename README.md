@@ -104,8 +104,11 @@ daily challenge, or synced stats.
 
 ## Playing
 
+- A round starts with one random quarter of the cover sharp and the rest blurred. Every wrong
+  guess reveals another quarter, so the full cover is visible after 3 misses (`src/lib/reveal.js`).
 - Type a guess; the autocomplete searches the **whole** dataset (searching only the pool would leak
-  the filters). ↑/↓ to move, Enter to submit, Esc to close.
+  the filters). Its thumbnails are blurred so results can't spoil the answer. ↑/↓ to move, Enter
+  to submit, Esc to close.
 - The Hint button unlocks after 3 tries and reveals 4 hints in order (−15 points each).
 - Give up reveals the answer, scores 0 and resets the streak.
 - When the answer is showing, Enter / Space / → loads the next album.

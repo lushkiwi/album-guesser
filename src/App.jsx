@@ -25,10 +25,13 @@ import {
   weightedPick,
 } from './lib/pool.js';
 import { HINT_COUNT } from './lib/hints.js';
+import { QUADRANT_COUNT, shuffledQuadrants, visibleQuadrants } from './lib/reveal.js';
 import { KEYS, loadJSON, saveJSON } from './lib/storage.js';
 
 const EMPTY_STATS = { solved: 0, played: 0, streak: 0, best: 0, points: 0 };
-const NEW_ROUND = { status: 'playing', album: null, tries: 0, hintsRevealed: 0, guesses: [], points: 0 };
+const NEW_ROUND = {
+  status: 'playing', album: null, tries: 0, hintsRevealed: 0, guesses: [], points: 0, quadrantOrder: [0, 1, 2, 3],
+};
 
 const clampYear = (value, fallback) => {
   const n = Number(value);
@@ -108,7 +111,7 @@ export default function App() {
     if (unseen.length === 0) seenRef.current = new Set(); // pool exhausted -> start over
     const album = weightedPick(pool, seenRef.current, filters.difficulty);
     if (album) seenRef.current.add(album.id);
-    setRound({ ...NEW_ROUND, album });
+    setRound({ ...NEW_ROUND, album, quadrantOrder: shuffledQuadrants() });
   }, [pool, filters.difficulty]);
 
   // Start the first round, and recover if the pool was empty when we tried before.
@@ -207,6 +210,7 @@ export default function App() {
   /* --------------------------------------------------------- keyboard */
 
   const revealed = round.status !== 'playing';
+  const visible = visibleQuadrants(round.quadrantOrder, round.tries, revealed);
 
   useEffect(() => {
     if (!revealed) return undefined;
@@ -259,7 +263,7 @@ export default function App() {
               </div>
             ) : (
               <div className="game">
-                <CoverCard album={round.album} onError={handleCoverError} />
+                <CoverCard album={round.album} visible={visible} onError={handleCoverError} />
 
                 {revealed ? (
                   <RevealCard
@@ -271,7 +275,9 @@ export default function App() {
                   />
                 ) : (
                   <>
-                    <p className="try-counter">Try {round.tries + 1}</p>
+                    <p className="try-counter">
+                      Try {round.tries + 1} · {visible.length}/{QUADRANT_COUNT} of the cover revealed
+                    </p>
                     <div className="game__controls">
                       <GuessBox
                         albums={albums}

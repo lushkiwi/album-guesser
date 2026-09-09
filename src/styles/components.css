@@ -481,8 +481,19 @@
   height: 40px;
   flex: none;
   border-radius: 2px;
-  object-fit: cover;
   background: var(--bg-card);
+  overflow: hidden; /* clips the blurred image's soft edges */
+  position: relative;
+}
+
+/* Heavy blur + scale-up: the row keeps the cover's colour mood without spoiling the guess. */
+.dropdown__thumb-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(7px) saturate(1.15);
+  transform: scale(1.5);
 }
 
 .dropdown__text {

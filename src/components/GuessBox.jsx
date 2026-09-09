@@ -136,18 +136,19 @@ export default function GuessBox({ albums, onSubmit, disabled, shakeToken, focus
                 onMouseEnter={() => setActiveIndex(i)}
                 onClick={() => submit(album)}
               >
-                {album.cover ? (
-                  <img
-                    className="dropdown__thumb"
-                    src={thumbUrl(album.cover, 80)}
-                    alt=""
-                    loading="lazy"
-                    width={40}
-                    height={40}
-                  />
-                ) : (
-                  <span className="dropdown__thumb" />
-                )}
+                {/* Blurred on purpose: a sharp thumbnail would reveal the answer while typing. */}
+                <span className="dropdown__thumb" aria-hidden="true">
+                  {album.cover && (
+                    <img
+                      className="dropdown__thumb-img"
+                      src={thumbUrl(album.cover, 56)}
+                      alt=""
+                      loading="lazy"
+                      width={40}
+                      height={40}
+                    />
+                  )}
+                </span>
                 <span className="dropdown__text">
                   <span className="dropdown__title">{album.title}</span>
                   <span className="dropdown__meta">

@@ -1,10 +1,27 @@
 # Album Guesser
 
-A Spotify-themed guessing game: it shows an album cover, you guess the album. Infinite rounds,
-hints after 3 wrong tries, genre / year / difficulty filters, and a picker weighted toward the
-albums people actually recognise.
+**Play it: [album-guesser.vercel.app](https://album-guesser.vercel.app)**
 
-Static site — Vite + React 18, plain CSS, no backend and no API keys at runtime.
+A music-trivia game in the style of a streaming app: you see a blurred album cover and guess the
+album. A quarter of the cover starts sharp, and each wrong guess reveals another quarter. Rounds
+never run out. The catalog holds about 3,650 studio albums by 650+ artists, from 1955 to today.
+You can filter it by 17 genres, by year range, and by three difficulty levels. The picker favors
+the albums people actually recognize.
+
+## How it works
+
+- **Data:** about 750 albums are hand-curated with a popularity score out of 10. Another
+  ~2,900 come from Deezer's public API: the script follows related artists and scores each album
+  by its Deezer fan count, matched to the curated scores. Release years are checked against
+  iTunes (and optionally MusicBrainz), because Deezer often lists the date of a digital reissue.
+- **Covers:** art is looked up offline (Deezer first, iTunes as fallback) and loaded straight
+  from their CDNs at runtime. The repo stores only the URLs, never the images.
+- **Game logic:** the next album is picked with weight `popularity ^ exponent`, and no album
+  repeats until the pool runs out. A guess counts if it matches the title or one of its
+  aliases, ignoring case, accents, punctuation and `&` versus `and`. Hints unlock after 3 tries.
+- **Stack:** a static site built with Vite and React 18 and plain CSS. It has no backend, and
+  nothing calls an API or needs a key at runtime.
+
 Architecture, game rules and the UI theme are specified in [PLAN.md](./PLAN.md).
 
 ## Run it
